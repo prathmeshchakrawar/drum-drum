@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Drum Kit</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header>
+      <h1>🎶 Drum Kit</h1>
+      <p class="subtitle">Press the keys or click the drums to play</p>
+      <div class="keys-info">
+        <span>Q</span>
+        <span>W</span>
+        <span>E</span>
+        <span>A</span>
+        <span>S</span>
+        <span>D</span>
+        <span>F</span>
+      </div>
+    </header>
+    <main>
+      <section class="s1">
+        <div class="drum-pad" data-key="q">
+          <img src="./image/crash.png" alt="Crash" />
+          <span class="key-label">Q</span>
+          <audio src="./audio/audio_crash.mp3"></audio>
+        </div>
+        <div class="drum-pad" data-key="w">
+          <img src="./image/kick.png" alt="Kick Bass" />
+          <span class="key-label">W</span>
+          <audio src="./audio/kick-bass.mp3"></audio>
+        </div>
+        <div class="drum-pad" data-key="e">
+          <img src="./image/snare.png" alt="Snare" />
+          <span class="key-label">E</span>
+          <audio src="./audio/snare.mp3"></audio>
+        </div>
+        <div class="drum-pad" data-key="a">
+          <img src="./image/tom1.png" alt="Tom 1" />
+          <span class="key-label">A</span>
+          <audio src="./audio/tom-1.mp3"></audio>
+        </div>
+        <div class="drum-pad" data-key="s">
+          <img src="./image/tom2.png" alt="Tom 2" />
+          <span class="key-label">S</span>
+          <audio src="./audio/tom-2.mp3"></audio>
+        </div>
+        <div class="drum-pad" data-key="d">
+          <img src="./image/tom3.png" alt="Tom 3" />
+          <span class="key-label">D</span>
+          <audio src="./audio/tom-3.mp3"></audio>
+        </div>
+        <div class="drum-pad" data-key="f">
+          <img src="./image/tom4.png" alt="Tom 4" />
+          <span class="key-label">F</span>
+          <audio src="./audio/tom-4.mp3"></audio>
+        </div>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
